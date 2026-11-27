@@ -1,0 +1,308 @@
+{
+  "gameTitle": "指尖花语 · 美甲工坊",
+  "mode": "career_salon_lobby",
+  "version": "1.0.0",
+  "scoringWeights": {
+    "shape": 20,
+    "colorAndCoverage": 30,
+    "craftAndCharm": 35,
+    "uvCure": 15
+  },
+  "gradeRules": [
+    {
+      "grade": "S",
+      "minScore": 90,
+      "payRatio": 1.0,
+      "tipRatio": 0.35,
+      "expMult": 1.25,
+      "reputationDelta": 15
+    },
+    {
+      "grade": "A",
+      "minScore": 75,
+      "payRatio": 1.0,
+      "tipRatio": 0.15,
+      "expMult": 1.0,
+      "reputationDelta": 8
+    },
+    {
+      "grade": "B",
+      "minScore": 55,
+      "payRatio": 0.85,
+      "tipRatio": 0.0,
+      "expMult": 0.8,
+      "reputationDelta": 2
+    },
+    {
+      "grade": "C",
+      "minScore": 0,
+      "payRatio": 0.5,
+      "tipRatio": 0.0,
+      "expMult": 0.5,
+      "reputationDelta": -3
+    }
+  ],
+  "shopLevels": [
+    {
+      "level": 1,
+      "title": "街角原木小铺",
+      "expToNext": 120,
+      "dailyCustomers": 4,
+      "decorUpgradeCost": 300,
+      "visualTier": 1,
+      "requiredCriteriaCount": 2
+    },
+    {
+      "level": 2,
+      "title": "暖光花窗小店",
+      "expToNext": 310,
+      "dailyCustomers": 5,
+      "decorUpgradeCost": 550,
+      "visualTier": 1,
+      "requiredCriteriaCount": 2
+    },
+    {
+      "level": 3,
+      "title": "樱花美甲小屋",
+      "expToNext": 550,
+      "dailyCustomers": 5,
+      "decorUpgradeCost": 850,
+      "visualTier": 2,
+      "requiredCriteriaCount": 3
+    },
+    {
+      "level": 4,
+      "title": "法式花语沙龙",
+      "expToNext": 810,
+      "dailyCustomers": 6,
+      "decorUpgradeCost": 1250,
+      "visualTier": 2,
+      "requiredCriteriaCount": 3
+    },
+    {
+      "level": 5,
+      "title": "珍珠丝绒工坊",
+      "expToNext": 1110,
+      "dailyCustomers": 6,
+      "decorUpgradeCost": 1750,
+      "visualTier": 2,
+      "requiredCriteriaCount": 3
+    },
+    {
+      "level": 6,
+      "title": "玫瑰拱门雅舍",
+      "expToNext": 1420,
+      "dailyCustomers": 7,
+      "decorUpgradeCost": 2350,
+      "visualTier": 2,
+      "requiredCriteriaCount": 4
+    },
+    {
+      "level": 7,
+      "title": "星光猫眼会所",
+      "expToNext": 1760,
+      "dailyCustomers": 7,
+      "decorUpgradeCost": 3100,
+      "visualTier": 3,
+      "requiredCriteriaCount": 4
+    },
+    {
+      "level": 8,
+      "title": "香槟水晶沙龙",
+      "expToNext": 2120,
+      "dailyCustomers": 8,
+      "decorUpgradeCost": 4000,
+      "visualTier": 3,
+      "requiredCriteriaCount": 4
+    },
+    {
+      "level": 9,
+      "title": "御花园美甲馆",
+      "expToNext": 2490,
+      "dailyCustomers": 8,
+      "decorUpgradeCost": 5200,
+      "visualTier": 3,
+      "requiredCriteriaCount": 4
+    },
+    {
+      "level": 10,
+      "title": "顶奢指尖花房",
+      "expToNext": 0,
+      "dailyCustomers": 8,
+      "decorUpgradeCost": 0,
+      "visualTier": 3,
+      "requiredCriteriaCount": 4
+    }
+  ],
+  "timeSlots": {
+    "morning": {
+      "label": "清晨 · 柔白晨光",
+      "petalCount": 6,
+      "warmLightsOn": false
+    },
+    "afternoon": {
+      "label": "午后 · 暖金花语",
+      "petalCount": 12,
+      "warmLightsOn": false
+    },
+    "evening": {
+      "label": "傍晚 · 粉霞串灯",
+      "petalCount": 9,
+      "warmLightsOn": true
+    }
+  },
+  "customers": [
+    {
+      "id": "cust_xiaotao",
+      "name": "小桃",
+      "roleTitle": "甜系大学生",
+      "unlockLevel": 1,
+      "baseWeight": 35,
+      "budget": [
+        68,
+        96
+      ],
+      "patienceSec": 75,
+      "shapes": [
+        "round",
+        "almond"
+      ],
+      "crafts": [
+        "base_polish",
+        "charm_3d"
+      ],
+      "charms": [
+        "bow",
+        "pearl"
+      ]
+    },
+    {
+      "id": "cust_lin",
+      "name": "林总监",
+      "roleTitle": "职场干练 OL",
+      "unlockLevel": 1,
+      "baseWeight": 28,
+      "budget": [
+        120,
+        185
+      ],
+      "patienceSec": 58,
+      "shapes": [
+        "squoval",
+        "round"
+      ],
+      "crafts": [
+        "french_art",
+        "pearl_topcoat"
+      ],
+      "charms": [
+        "pearl"
+      ],
+      "maxCharms": 2
+    },
+    {
+      "id": "cust_qinghe",
+      "name": "清禾",
+      "roleTitle": "新中式小姐姐",
+      "unlockLevel": 2,
+      "baseWeight": 22,
+      "budget": [
+        155,
+        230
+      ],
+      "patienceSec": 68,
+      "shapes": [
+        "almond",
+        "coffin"
+      ],
+      "crafts": [
+        "pearl_topcoat",
+        "french_art"
+      ],
+      "charms": [
+        "pearl",
+        "flower"
+      ]
+    },
+    {
+      "id": "cust_kiki",
+      "name": "Kiki",
+      "roleTitle": "Y2K 潮流博主",
+      "unlockLevel": 3,
+      "baseWeight": 20,
+      "budget": [
+        210,
+        330
+      ],
+      "patienceSec": 52,
+      "shapes": [
+        "coffin",
+        "stiletto"
+      ],
+      "crafts": [
+        "cat_eye",
+        "charm_3d"
+      ],
+      "charms": [
+        "rhinestone",
+        "chain",
+        "bow"
+      ],
+      "minCharms": 4
+    },
+    {
+      "id": "cust_suwan",
+      "name": "苏晚",
+      "roleTitle": "待嫁新娘 · VIP",
+      "unlockLevel": 3,
+      "baseWeight": 8,
+      "budget": [
+        420,
+        560
+      ],
+      "patienceSec": 70,
+      "shapes": [
+        "almond",
+        "coffin"
+      ],
+      "crafts": [
+        "french_art",
+        "pearl_topcoat",
+        "charm_3d"
+      ],
+      "charms": [
+        "pearl",
+        "crown",
+        "rhinestone"
+      ],
+      "isSpecialEvent": true
+    },
+    {
+      "id": "cust_jiang",
+      "name": "江小姐",
+      "roleTitle": "匿名美甲测评师",
+      "unlockLevel": 4,
+      "baseWeight": 6,
+      "budget": [
+        300,
+        380
+      ],
+      "patienceSec": 55,
+      "shapes": [
+        "almond",
+        "squoval",
+        "coffin"
+      ],
+      "crafts": [
+        "cat_eye",
+        "french_art",
+        "pearl_topcoat"
+      ],
+      "charms": [
+        "pearl",
+        "rhinestone"
+      ],
+      "isSpecialEvent": true
+    }
+  ]
+}

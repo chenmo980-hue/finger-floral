@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Noto Serif SC', 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    --salon-bg: #F5EFE9;
+    --salon-surface: #FFFDFB;
+    --salon-border: #E5D8CE;
+    --salon-ink: #2D2220;
+    --salon-muted: #7B6762;
+    --salon-accent: #C7496C;
+    --salon-accent-hover: #AE3A5B;
+    --salon-gold: #C29656;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: var(--salon-bg);
+    color: var(--salon-ink);
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek horizontal scrollbar for swatch tray */
+.salon-scroll::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+.salon-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.salon-scroll::-webkit-scrollbar-thumb {
+  background: rgba(123, 103, 98, 0.25);
+  border-radius: 9999px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes uvPulse {
+  0%, 100% { opacity: 0.65; }
+  50% { opacity: 1; }
+}
+
+@keyframes sakuraDrift {
+  0% {
+    transform: translate3d(0, -8%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.82;
+  }
+  88% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(42px, 108vh, 0) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+@keyframes customerEnter {
+  0% {
+    transform: translate3d(0, 18px, 0) scale(0.985);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes customerBreathe {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0);
+  }
+}
+
+@keyframes chimeSway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(11deg);
+  }
+  45% {
+    transform: rotate(-8deg);
+  }
+  70% {
+    transform: rotate(5deg);
+  }
+  88% {
+    transform: rotate(-2deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

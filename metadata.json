@@ -1,0 +1,6 @@
+{
+  "name": "指尖花语 · 美甲工坊",
+  "description": "一款温馨精致的2D女生美甲染指甲游戏，支持自由调色涂刷、甲型修剪、猫眼珠光封层、法式彩绘、立体饰品与UV照灯固化。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
